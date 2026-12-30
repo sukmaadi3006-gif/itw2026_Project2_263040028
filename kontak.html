@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontak | Pangkas Raka</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="kepala">
+      <div class="wadah baris">
+        <a class="logo" href="index.html">Pangkas Raka</a>
+
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Buka atau tutup menu"
+        />
+        <label for="menu-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav>
+          <a href="index.html" aria-current="page">Beranda</a>
+          <a href="layanan.html">Layanan</a>
+          <a href="galeri.html">Galeri</a>
+          <a href="tentang.html">Tentang</a>
+          <a href="kontak.html">Kontak</a>
+        </nav>
+      </div>
+    </header>
+    <div class="tiang"></div>
+    <main>
+      <section class="wadah bagian dua">
+        <div>
+          <h1>Pesan jadwal</h1>
+          <p>
+            Tulis nama, hari, jam, dan layanan. Tombol di bawah membuka
+            WhatsApp.
+          </p>
+          <form
+            action="https://wa.me/6281234567890"
+            method="get"
+            target="_blank"
+          >
+            <label for="pesan">Pesan kamu</label>
+            <textarea
+              id="pesan"
+              name="text"
+              rows="6"
+              required
+              placeholder="Halo, saya Budi. Mau potong rambut hari Sabtu jam 14.00."
+            ></textarea>
+            <button class="tombol" type="submit">Kirim lewat WhatsApp</button>
+          </form>
+        </div>
+        <div class="kartu">
+          <h2>Lokasi dan jam buka</h2>
+          <p>Jl. Contoh No. 10, Bandung</p>
+          <p>
+            Selasa–Jumat: 10.00–20.00<br />Sabtu–Minggu: 10.00–20.00<br />Senin:
+            libur
+          </p>
+          <p>
+            <a href="https://maps.google.com/?q=Bandung" target="_blank"
+              >Buka di Google Maps</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wadah">
+        <p>Pangkas Raka, Jl. Contoh No. 10, Bandung</p>
+        <p>Selasa–Minggu, 10.00–20.00. Senin libur.</p>
+      </div>
+    </footer>
+  </body>
+</html>

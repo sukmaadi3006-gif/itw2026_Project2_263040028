@@ -1,9 +1,76 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beranda | Pangkas Raka</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body></body>
+  <body>
+    <header class="kepala">
+      <div class="wadah baris">
+        <a class="logo" href="index.html">Pangkas Raka</a>
+
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Buka atau tutup menu"
+        />
+        <label for="menu-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav>
+          <a href="index.html" aria-current="page">Beranda</a>
+          <a href="layanan.html">Layanan</a>
+          <a href="galeri.html">Galeri</a>
+          <a href="tentang.html">Tentang</a>
+          <a href="kontak.html">Kontak</a>
+        </nav>
+      </div>
+    </header>
+    <div class="tiang"></div>
+    <main>
+      <section class="hero">
+        <div class="wadah">
+          <h1>Satu kursi, satu tukang cukur</h1>
+          <p>
+            Setiap kepala saya kerjakan sendiri, dari ngobrol soal model sampai
+            sapuan terakhir.
+          </p>
+          <a class="tombol" href="kontak.html">Pesan jadwal</a>
+        </div>
+      </section>
+      <section class="wadah bagian">
+        <h2>Kenapa cukur di sini</h2>
+        <div class="kisi">
+          <article class="kartu">
+            <h3>Tangan yang sama</h3>
+            <p>Tidak ada karyawan. Gaya favoritmu saya ingat.</p>
+          </article>
+          <article class="kartu">
+            <h3>Tidak terburu-buru</h3>
+            <p>Satu pelanggan per jadwal, jadi hasilnya teliti.</p>
+          </article>
+          <article class="kartu">
+            <h3>Alat bersih</h3>
+            <p>Sisir, gunting, dan clipper dibersihkan setiap pergantian.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wadah">
+        <p>Pangkas Raka, Jl. Contoh No. 10, Bandung</p>
+        <p>Selasa–Minggu, 10.00–20.00. Senin libur.</p>
+      </div>
+    </footer>
+  </body>
 </html>

@@ -1,0 +1,323 @@
+:root {
+  --kopi-tua: #2b1a10;
+  --coklat: #5a3620;
+  --kulit: #9a6236;
+  --karamel: #d8b48a;
+  --susu: #f0e2cf;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Karla, Arial, sans-serif;
+  background: var(--susu);
+  color: var(--kopi-tua);
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+}
+h1,
+h2,
+h3,
+.logo {
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+h1 {
+  font-size: clamp(2rem, 6vw, 3.8rem);
+  margin-bottom: 1rem;
+}
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  margin-bottom: 1.25rem;
+}
+p {
+  margin-bottom: 1rem;
+  max-width: 65ch;
+}
+a {
+  color: var(--coklat);
+}
+a:focus-visible,
+button:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--kulit);
+  outline-offset: 3px;
+}
+.wadah {
+  width: min(1100px, 92%);
+  margin-inline: auto;
+}
+.bagian {
+  padding-block: clamp(2.5rem, 7vw, 5rem);
+}
+
+/* Header dan navigasi */
+.kepala {
+  background: var(--kopi-tua);
+  padding-block: 1rem;
+}
+.baris {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+.logo {
+  color: var(--karamel);
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+nav a {
+  color: var(--susu);
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+}
+nav a:hover,
+nav a[aria-current="page"] {
+  background: var(--karamel);
+  color: var(--kopi-tua);
+}
+
+/* Tombol hamburger: disembunyikan di layar lebar */
+.menu-toggle,
+.hamburger {
+  display: none;
+}
+
+/* Tablet kecil dan HP */
+@media (max-width: 700px) {
+  /* Checkbox tidak terlihat, tetapi tetap bisa dipakai lewat keyboard */
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .hamburger span {
+    width: 26px;
+    height: 3px;
+    background: var(--susu);
+    border-radius: 2px;
+    transition:
+      transform 0.25s,
+      opacity 0.25s;
+  }
+
+  .menu-toggle:focus-visible + .hamburger {
+    outline: 2px solid var(--karamel);
+  }
+
+  /* Menu tertutup secara bawaan */
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+  }
+  nav a {
+    padding: 0.75rem 0.8rem;
+  }
+
+  /* Menu terbuka saat checkbox dicentang */
+  .menu-toggle:checked ~ nav {
+    display: flex;
+  }
+
+  /* Garis tiga berubah menjadi tanda X */
+  .menu-toggle:checked + .hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .menu-toggle:checked + .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-toggle:checked + .hamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+}
+
+/* Garis tiang barber */
+.tiang {
+  height: 14px;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--kulit) 0 16px,
+    var(--susu) 16px 32px,
+    var(--coklat) 32px 48px,
+    var(--susu) 48px 64px
+  );
+}
+
+.hero {
+  background: var(--coklat);
+  color: var(--susu);
+  padding-block: clamp(4rem, 14vw, 9rem);
+  text-align: center;
+}
+.hero p {
+  margin-inline: auto;
+  font-size: 1.15rem;
+}
+.tombol {
+  display: inline-block;
+  background: var(--karamel);
+  color: var(--kopi-tua);
+  border: 2px solid var(--kopi-tua);
+  border-radius: 4px;
+  padding: 0.8rem 1.6rem;
+  font:
+    700 1rem Karla,
+    Arial,
+    sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+.tombol:hover {
+  background: var(--kulit);
+  color: #fff;
+}
+
+.kisi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.5rem;
+}
+.kartu {
+  border: 2px solid var(--coklat);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+h3 {
+  color: var(--coklat);
+  margin-bottom: 0.5rem;
+}
+
+.harga {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+.harga li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding-block: 1rem;
+  border-bottom: 2px dotted var(--kulit);
+}
+.harga span {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.harga small {
+  display: block;
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+.harga b {
+  color: var(--coklat);
+  font-size: 1.2rem;
+}
+
+.foto {
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--kulit), var(--kopi-tua));
+  color: #fff;
+  border-radius: 8px;
+}
+figure img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+figcaption {
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+.dua {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+.potret {
+  aspect-ratio: 4 / 5;
+}
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+textarea {
+  width: 100%;
+  padding: 0.8rem;
+  font: inherit;
+  border: 2px solid var(--coklat);
+  border-radius: 4px;
+  background: #fff;
+}
+
+footer {
+  background: var(--kopi-tua);
+  color: var(--karamel);
+  padding-block: 1.5rem;
+  text-align: center;
+}
+footer p {
+  margin: 0 auto;
+}
+
+/* Tablet kecil dan HP */
+@media (max-width: 768px) {
+  .dua {
+    grid-template-columns: 1fr;
+  }
+  .baris {
+    justify-content: center;
+  }
+}
+@media (max-width: 480px) {
+  nav {
+    justify-content: center;
+  }
+  nav a {
+    padding: 0.35rem 0.55rem;
+    font-size: 0.95rem;
+  }
+  .tombol {
+    width: 100%;
+    text-align: center;
+  }
+}
